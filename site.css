@@ -1,0 +1,28 @@
+* { box-sizing: border-box }
+:root { color-scheme: light; --ink: #182436; --soft: #48596e; --paper: #f8f7f1; --line: #d0d2cb; --accent: #9c350b }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.56 system-ui, sans-serif }
+header { background: #23262a; border-bottom: 4px solid #ee861f }
+nav, main, footer { width: min(100% - 2.5rem, 44rem); margin: auto }
+nav, nav div { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap }
+nav { justify-content: space-between; padding: 12px 0; gap: 0 }
+nav img { display: block; width: 8.4rem; max-width: 100%; height: auto }
+nav a { display: inline-flex; min-height: 44px; align-items: center; color: #e4ebf3; font-weight: 600; font-size: .95rem; text-decoration: none }
+nav a[aria-current] { text-decoration: underline; text-decoration-color: #ee861f; text-underline-offset: 6px }
+main { padding: clamp(1.6rem, 6vw, 3.6rem) 0 2rem }
+h1, h2, p { margin: 0 }
+h1 { font-size: clamp(2.05rem, 7vw, 3.5rem); line-height: 1.04; letter-spacing: -.045em }
+h2 { margin: 2.1rem 0 .55rem; line-height: 1.25; font-size: 1.35rem; letter-spacing: -.02em }
+.intro { margin: 1rem 0 1.65rem; font-size: 1.15rem; color: var(--soft) }
+.note { color: var(--soft); font-size: .92rem }
+mark { background: #ffe7c8; color: #703100; padding: 0 .25em }
+.draft { color: #703100; background: #ffe7c8; padding: .55rem 1rem; font-size: .9rem; text-align: center }
+a { color: var(--accent); text-underline-offset: 3px; overflow-wrap: anywhere }
+a:focus-visible, summary:focus-visible { outline: 3px solid #368fe1; outline-offset: 3px }
+details { border-top: 1px solid var(--line) }
+summary { cursor: pointer; padding: 1rem 0; line-height: 1.4; font-weight: 650 }
+summary::marker { color: var(--accent) }
+details p { padding-bottom: 1.2rem; color: var(--soft) }
+footer { border-top: 1px solid var(--line); padding: 1.2rem 0 3rem; font-size: .94rem; color: var(--soft) }
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark; --ink: #f1efe7; --soft: #c0ccd8; --paper: #14171b; --line: #424850; --accent: #ffb560 }
+}
